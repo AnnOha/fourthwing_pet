@@ -1,4 +1,4 @@
-# Packs rendered pictures into frames.bin, shrunk to 600x500 and cropped to what is visible.
+# Packs rendered pictures into one .bin file per dragon, shrunk to 600x500 and cropped to what is visible.
 # Run: python pack_frames.py [--consume] <out> <folder> [<folder>...]     --consume deletes the source pictures just before writing
 import sys, glob, io, os, struct
 import numpy as np
